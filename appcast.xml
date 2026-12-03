@@ -3,6 +3,15 @@
     <channel>
         <title>PomoFox</title>
         <item>
+            <title>1.21.1</title>
+            <pubDate>Thu, 03 Dec 2026 02:29:23 +0000</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.21.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/hey-yvan/pomofox-releases/releases/download/v1.21.1/PomoFox-1.21.1.dmg" length="62238460" type="application/octet-stream" sparkle:edSignature="wxF53NSXZPSz4EakPp5Iyljc/a0b14VjBi5fJCcvJ3Nx1ptqaOlOBrpolz1SatmsjdrnVeimkDJaOoklyNy4BA=="/>
+        </item>
+        <item>
             <title>1.21.0</title>
             <pubDate>Thu, 03 Dec 2026 00:17:22 +0000</pubDate>
             <sparkle:version>42</sparkle:version>
